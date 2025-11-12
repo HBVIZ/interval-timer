@@ -1,0 +1,48 @@
+import { WorkoutPreset } from '../types';
+
+export const DEFAULT_PRESETS: WorkoutPreset[] = [
+  {
+    id: 'tabata',
+    name: 'Tabata',
+    description: 'High-intensity interval training: 20s work, 10s rest',
+    workTime: 20,
+    restTime: 10,
+    rounds: 8,
+    sets: 1,
+    restBetweenSets: 60,
+    isCustom: false,
+  },
+  {
+    id: 'hiit-classic',
+    name: 'HIIT Classic',
+    description: 'Classic HIIT workout: 45s work, 15s rest',
+    workTime: 45,
+    restTime: 15,
+    rounds: 12,
+    sets: 1,
+    restBetweenSets: 90,
+    isCustom: false,
+  },
+  {
+    id: 'emom',
+    name: 'EMOM',
+    description: 'Every Minute on the Minute: 40s work, 20s rest',
+    workTime: 40,
+    restTime: 20,
+    rounds: 10,
+    sets: 1,
+    restBetweenSets: 60,
+    isCustom: false,
+  },
+  {
+    id: 'pyramid',
+    name: 'Pyramid Training',
+    description: 'Progressive intervals: 30s work, 30s rest',
+    workTime: 30,
+    restTime: 30,
+    rounds: 10,
+    sets: 3,
+    restBetweenSets: 120,
+    isCustom: false,
+  },
+];
